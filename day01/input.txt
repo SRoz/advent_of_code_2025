@@ -1,0 +1,2 @@
+# Add your puzzle input here
+# Get it from https://adventofcode.com/2025/day/1/input
